@@ -1,0 +1,47 @@
+{
+  "name": "sunday-league",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Amateur football club noticeboard with a league table, fixtures, and the next match pinned and counting down.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "ng serve",
+    "build": "ng build",
+    "lint": "eslint .",
+    "preview": "serve dist/sunday-league/browser"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "angular",
+    "typescript",
+    "football",
+    "sunday-league",
+    "league-table",
+    "club-noticeboard"
+  ],
+  "dependencies": {
+    "@angular/common": "^21.2.0",
+    "@angular/compiler": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/platform-browser": "^21.2.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.3.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.2.25",
+    "@angular/cli": "^22.2.3",
+    "@angular/compiler-cli": "^21.2.0",
+    "@eslint/js": "^10.0.1",
+    "angular-eslint": "22.6.0",
+    "eslint": "^10.6.0",
+    "serve": "^14.2.6",
+    "typescript": "~5.9.0",
+    "typescript-eslint": "8.62.1"
+  },
+  "overrides": {
+    "compression": "^1.8.2",
+    "vite": "7.3.7"
+  }
+}
